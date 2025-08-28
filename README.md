@@ -15,13 +15,13 @@ A powerful MDX editor component for React applications, built specifically for N
 ## Installation
 
 ```bash
-npm install veda-content-editor
+npm install @teamimpact/veda-content-editor
 ```
 
 or
 
 ```bash
-yarn add veda-content-editor
+yarn add @teamimpact/veda-content-editor
 ```
 
 ## Usage
@@ -29,8 +29,8 @@ yarn add veda-content-editor
 ### Basic Setup
 
 ```jsx
-import { VEDAContentEditor } from 'veda-content-editor';
-import 'veda-content-editor/style.css';
+import { VEDAContentEditor } from '@teamimpact/veda-content-editor';
+import '@teamimpact/veda-content-editor/style.css';
 
 function App() {
   const handleChange = (content) => {
@@ -56,8 +56,8 @@ function App() {
 ### Full Example with All Props
 
 ```jsx
-import { VEDAContentEditor } from 'veda-content-editor';
-import 'veda-content-editor/style.css';
+import { VEDAContentEditor } from '@teamimpact/veda-content-editor';
+import '@teamimpact/veda-content-editor/style.css';
 
 function App() {
   const initialContent = `
